@@ -1,6 +1,7 @@
 using corenew.Models;
 using Microsoft.EntityFrameworkCore;
 
+//added comments to check in guthub
 var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddDbContext<AppDbContext>(options =>
