@@ -1,0 +1,42 @@
+﻿@model corenew.Models.product
+
+@{
+    ViewData["Title"] = "Details";
+}
+
+<h1>Details</h1>
+
+<div>
+    <h4>product</h4>
+    <hr />
+    <dl class="row">
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.pro_name)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.pro_name)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.pro_image)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.pro_image)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.pro_des)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.pro_des)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.pro_price)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.pro_price)
+        </dd>
+    </dl>
+</div>
+<div>
+    <a asp-action="Edit" asp-route-id="@Model?.pro_id">Edit</a> |
+    <a asp-action="Index">Back to List</a>
+</div>
